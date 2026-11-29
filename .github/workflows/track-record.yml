@@ -124,6 +124,9 @@ jobs:
             *) echo "::error::Invalid session: $session"; exit 1 ;;
           esac
           markets="$INPUT_MARKETS"
+          if [ "$EVENT_NAME" = "schedule" ]; then
+            markets=cn
+          fi
           if [ -z "$markets" ]; then
             case "$session" in
               asia) markets=cn,hk,jp,kr,tw,in ;;
