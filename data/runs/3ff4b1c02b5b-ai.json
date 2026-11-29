@@ -1,0 +1,790 @@
+{
+  "strategy": "balanced_alpha",
+  "market": "cn",
+  "strategy_version": "1.3",
+  "strategy_category": "framework",
+  "snapshot_count": 5578,
+  "after_filter_count": 290,
+  "picks": [
+    {
+      "rank": 1,
+      "code": "000893",
+      "name": "亚钾国际",
+      "final_score": 72.2247,
+      "screen_score": 74.04117241379309,
+      "llm_score": 72.0,
+      "ranking_reason": "资金净流入且无红旗，因子无短板，优于同分候选。",
+      "risk_summary": "龙虎榜净卖出记录显示短线资金分歧，化肥主题热度仅一般。",
+      "price": 30.6,
+      "change_pct": 1.22,
+      "amount": 625387356.96,
+      "total_mv": 28275966322.0,
+      "turnover_rate": 2.59,
+      "volume_ratio": 1.84,
+      "pe_ratio": 13.17814259,
+      "pb_ratio": 1.87291204,
+      "industry": "化肥农药",
+      "concepts": "",
+      "industry_rank": null,
+      "industry_change_pct": null,
+      "industry_heat_score": null,
+      "concept_heat_score": null,
+      "board_heat_score": null,
+      "board_heat_latest_score": null,
+      "board_heat_trend_score": null,
+      "board_heat_persistence_score": null,
+      "board_heat_cooling_score": null,
+      "board_heat_observations": null,
+      "board_heat_state": "",
+      "board_heat_summary": "",
+      "change_60d": null,
+      "signal_score": null,
+      "ma_bullish": null,
+      "price_above_ma20": null,
+      "macd_status": "",
+      "rsi_status": "",
+      "breakout_20d_pct": null,
+      "range_20d_pct": null,
+      "volume_ratio_20d": null,
+      "body_pct": null,
+      "pullback_to_ma20_pct": null,
+      "consolidation_days_20d": null,
+      "volatility_20d_pct": null,
+      "max_drawdown_20d_pct": null,
+      "atr_20_pct": null,
+      "daily_quality_score": null,
+      "daily_quality_flags": "",
+      "daily_source": "",
+      "factor_scores": {
+        "value": 74.0078,
+        "liquidity": 88.6207,
+        "momentum": 60.465,
+        "reversal": 43.38,
+        "activity": 81.823,
+        "stability": 74.34,
+        "size": 82.069,
+        "theme_heat": 50.0,
+        "topic_alignment": 50.0
+      },
+      "llm_confidence": 0.62,
+      "llm_sector": "化肥农药",
+      "llm_theme": "钾肥资源+公募调研",
+      "llm_tags": [
+        "价值",
+        "资金",
+        "周期",
+        "sector:化肥农药",
+        "theme:钾肥资源+公募调研",
+        "style_fit:均衡型，符合多维度不差偏好"
+      ],
+      "llm_catalysts": [
+        "化肥涨价",
+        "机构调研落地"
+      ],
+      "llm_risks": [
+        "龙虎榜净卖出"
+      ],
+      "llm_thesis": "低PE13.2、主力净流入2.09%，情报无重大负面，价值与流动性均衡。",
+      "llm_style_fit": "均衡型，符合多维度不差偏好",
+      "llm_watch_items": [
+        "钾肥价格",
+        "主力净流入持续性"
+      ],
+      "llm_invalidators": [
+        "主力转为大额净流出"
+      ],
+      "risk_score": 10.0,
+      "risk_level": "low",
+      "risk_penalty": 1.2,
+      "risk_flags": [
+        "龙虎榜净卖出"
+      ],
+      "excluded_by_risk": false,
+      "portfolio_penalty": 0.0,
+      "portfolio_flags": [],
+      "post_analysis_status": {
+        "scorecard": "completed"
+      },
+      "post_analysis_summaries": {
+        "scorecard": "本地后置评分: 未发现额外加分项；风险: 龙虎榜净卖出"
+      },
+      "post_analysis_score_deltas": {
+        "scorecard": 0.2
+      },
+      "post_analysis_results": {
+        "scorecard": {
+          "risk_flags": [
+            "龙虎榜净卖出"
+          ],
+          "tags": []
+        }
+      },
+      "post_analysis_tags": [],
+      "dsa_context": {},
+      "dsa_news": [],
+      "dsa_analysis_summary": "",
+      "deep_analysis_status": "not_requested",
+      "deep_analysis_query_id": "",
+      "deep_analysis_summary": "",
+      "deep_analysis_error": "",
+      "deep_analysis_result": null,
+      "deep_analysis_signal_score": null,
+      "deep_analysis_sentiment_score": null,
+      "deep_analysis_operation_advice": "",
+      "deep_analysis_trend_prediction": "",
+      "deep_analysis_risk_flags": [],
+      "topic_alignment_status": "unassessed",
+      "topic_alignment_role": "none",
+      "topic_alignment_reason": "缺少题材或热点路线标签，无法评估对齐",
+      "matched_topics": [],
+      "unmatched_topics": []
+    },
+    {
+      "rank": 2,
+      "code": "605090",
+      "name": "九丰能源",
+      "final_score": 71.4103,
+      "screen_score": 67.01724137931035,
+      "llm_score": 70.0,
+      "ranking_reason": "价值端最强且无红旗，作为防守型价值配置优于名气白马。",
+      "risk_summary": "流动性因子57.9偏低，成交额不足30亿级别。",
+      "price": 26.8,
+      "change_pct": 3.88,
+      "amount": 296400782.0,
+      "total_mv": 18935624902.0,
+      "turnover_rate": 1.59,
+      "volume_ratio": 1.75,
+      "pe_ratio": 12.27321919,
+      "pb_ratio": 1.51960228,
+      "industry": "燃气",
+      "concepts": "",
+      "industry_rank": null,
+      "industry_change_pct": null,
+      "industry_heat_score": null,
+      "concept_heat_score": null,
+      "board_heat_score": null,
+      "board_heat_latest_score": null,
+      "board_heat_trend_score": null,
+      "board_heat_persistence_score": null,
+      "board_heat_cooling_score": null,
+      "board_heat_observations": null,
+      "board_heat_state": "",
+      "board_heat_summary": "",
+      "change_60d": null,
+      "signal_score": null,
+      "ma_bullish": null,
+      "price_above_ma20": null,
+      "macd_status": "",
+      "rsi_status": "",
+      "breakout_20d_pct": null,
+      "range_20d_pct": null,
+      "volume_ratio_20d": null,
+      "body_pct": null,
+      "pullback_to_ma20_pct": null,
+      "consolidation_days_20d": null,
+      "volatility_20d_pct": null,
+      "max_drawdown_20d_pct": null,
+      "atr_20_pct": null,
+      "daily_quality_score": null,
+      "daily_quality_flags": "",
+      "daily_source": "",
+      "factor_scores": {
+        "value": 88.2112,
+        "liquidity": 57.931,
+        "momentum": 69.11,
+        "reversal": 5.0,
+        "activity": 77.8146,
+        "stability": 66.36,
+        "size": 71.0345,
+        "theme_heat": 50.0,
+        "topic_alignment": 50.0
+      },
+      "llm_confidence": 0.6,
+      "llm_sector": "燃气",
+      "llm_theme": "低估值燃气+顺价",
+      "llm_tags": [
+        "价值",
+        "防守",
+        "sector:燃气",
+        "theme:低估值燃气+顺价",
+        "style_fit:防守价值型，平衡组合风格"
+      ],
+      "llm_catalysts": [
+        "气价顺价",
+        "旺季需求"
+      ],
+      "llm_risks": [],
+      "llm_thesis": "价值因子88.2居首、PE12.3，量比1.75温和放量，情报无负面。",
+      "llm_style_fit": "防守价值型，平衡组合风格",
+      "llm_watch_items": [
+        "LNG价格",
+        "成交量能"
+      ],
+      "llm_invalidators": [
+        "量能持续萎缩"
+      ],
+      "risk_score": 0.0,
+      "risk_level": "low",
+      "risk_penalty": 0.0,
+      "risk_flags": [],
+      "excluded_by_risk": false,
+      "portfolio_penalty": 0.0,
+      "portfolio_flags": [],
+      "post_analysis_status": {
+        "scorecard": "completed"
+      },
+      "post_analysis_summaries": {
+        "scorecard": "本地后置评分: value_quality"
+      },
+      "post_analysis_score_deltas": {
+        "scorecard": 3.2
+      },
+      "post_analysis_results": {
+        "scorecard": {
+          "risk_flags": [],
+          "tags": [
+            "value_quality"
+          ]
+        }
+      },
+      "post_analysis_tags": [
+        "value_quality"
+      ],
+      "dsa_context": {},
+      "dsa_news": [],
+      "dsa_analysis_summary": "",
+      "deep_analysis_status": "not_requested",
+      "deep_analysis_query_id": "",
+      "deep_analysis_summary": "",
+      "deep_analysis_error": "",
+      "deep_analysis_result": null,
+      "deep_analysis_signal_score": null,
+      "deep_analysis_sentiment_score": null,
+      "deep_analysis_operation_advice": "",
+      "deep_analysis_trend_prediction": "",
+      "deep_analysis_risk_flags": [],
+      "topic_alignment_status": "unassessed",
+      "topic_alignment_role": "none",
+      "topic_alignment_reason": "缺少题材或热点路线标签，无法评估对齐",
+      "matched_topics": [],
+      "unmatched_topics": []
+    },
+    {
+      "rank": 3,
+      "code": "601058",
+      "name": "赛轮轮胎",
+      "final_score": 71.2514,
+      "screen_score": 67.41896551724138,
+      "llm_score": 69.0,
+      "ranking_reason": "稳定性与价值双优，涨幅落后池内，追高风险最低。",
+      "risk_summary": "动量56.2偏弱，今日逆势下跌显示短期资金不关注。",
+      "price": 12.28,
+      "change_pct": -0.08,
+      "amount": 569214604.0,
+      "total_mv": 40377871181.0,
+      "turnover_rate": 1.43,
+      "volume_ratio": 1.54,
+      "pe_ratio": 12.00673381,
+      "pb_ratio": 1.78454801,
+      "industry": "橡胶制品",
+      "concepts": "",
+      "industry_rank": null,
+      "industry_change_pct": null,
+      "industry_heat_score": null,
+      "concept_heat_score": null,
+      "board_heat_score": null,
+      "board_heat_latest_score": null,
+      "board_heat_trend_score": null,
+      "board_heat_persistence_score": null,
+      "board_heat_cooling_score": null,
+      "board_heat_observations": null,
+      "board_heat_state": "",
+      "board_heat_summary": "",
+      "change_60d": null,
+      "signal_score": null,
+      "ma_bullish": null,
+      "price_above_ma20": null,
+      "macd_status": "",
+      "rsi_status": "",
+      "breakout_20d_pct": null,
+      "range_20d_pct": null,
+      "volume_ratio_20d": null,
+      "body_pct": null,
+      "pullback_to_ma20_pct": null,
+      "consolidation_days_20d": null,
+      "volatility_20d_pct": null,
+      "max_drawdown_20d_pct": null,
+      "atr_20_pct": null,
+      "daily_quality_score": null,
+      "daily_quality_flags": "",
+      "daily_source": "",
+      "factor_scores": {
+        "value": 79.9784,
+        "liquidity": 85.1724,
+        "momentum": 56.24,
+        "reversal": 62.04,
+        "activity": 76.2858,
+        "stability": 77.76,
+        "size": 95.1724,
+        "theme_heat": 50.0,
+        "topic_alignment": 50.0
+      },
+      "llm_confidence": 0.6,
+      "llm_sector": "橡胶制品",
+      "llm_theme": "轮胎出海+高稳定性",
+      "llm_tags": [
+        "价值",
+        "防守",
+        "稳定",
+        "sector:橡胶制品",
+        "theme:轮胎出海+高稳定性",
+        "style_fit:低波动价值，适合防守底仓"
+      ],
+      "llm_catalysts": [
+        "海外产能",
+        "原材料回落"
+      ],
+      "llm_risks": [],
+      "llm_thesis": "稳定性77.8最高、PE12.0，反转62分，今日微跌未透支。",
+      "llm_style_fit": "低波动价值，适合防守底仓",
+      "llm_watch_items": [
+        "海运费",
+        "轮胎出口数据"
+      ],
+      "llm_invalidators": [
+        "动量继续走弱破位"
+      ],
+      "risk_score": 0.0,
+      "risk_level": "low",
+      "risk_penalty": 0.0,
+      "risk_flags": [],
+      "excluded_by_risk": false,
+      "portfolio_penalty": 0.0,
+      "portfolio_flags": [],
+      "post_analysis_status": {
+        "scorecard": "completed"
+      },
+      "post_analysis_summaries": {
+        "scorecard": "本地后置评分: value_quality"
+      },
+      "post_analysis_score_deltas": {
+        "scorecard": 3.2
+      },
+      "post_analysis_results": {
+        "scorecard": {
+          "risk_flags": [],
+          "tags": [
+            "value_quality"
+          ]
+        }
+      },
+      "post_analysis_tags": [
+        "value_quality"
+      ],
+      "dsa_context": {},
+      "dsa_news": [],
+      "dsa_analysis_summary": "",
+      "deep_analysis_status": "not_requested",
+      "deep_analysis_query_id": "",
+      "deep_analysis_summary": "",
+      "deep_analysis_error": "",
+      "deep_analysis_result": null,
+      "deep_analysis_signal_score": null,
+      "deep_analysis_sentiment_score": null,
+      "deep_analysis_operation_advice": "",
+      "deep_analysis_trend_prediction": "",
+      "deep_analysis_risk_flags": [],
+      "topic_alignment_status": "unassessed",
+      "topic_alignment_role": "none",
+      "topic_alignment_reason": "缺少题材或热点路线标签，无法评估对齐",
+      "matched_topics": [],
+      "unmatched_topics": []
+    },
+    {
+      "rank": 4,
+      "code": "600267",
+      "name": "海正药业",
+      "final_score": 70.7982,
+      "screen_score": 70.66358620689655,
+      "llm_score": 68.0,
+      "ranking_reason": "价值突出且资金流入，但反转5分显示短期涨幅已高。",
+      "risk_summary": "反转因子5分，青蒿素概念属单日炒作易退潮。",
+      "price": 12.49,
+      "change_pct": 3.39,
+      "amount": 353521739.0,
+      "total_mv": 14741598479.0,
+      "turnover_rate": 2.44,
+      "volume_ratio": 1.38,
+      "pe_ratio": 12.02927543,
+      "pb_ratio": 1.54974285,
+      "industry": "化学制药",
+      "concepts": "",
+      "industry_rank": null,
+      "industry_change_pct": null,
+      "industry_heat_score": null,
+      "concept_heat_score": null,
+      "board_heat_score": null,
+      "board_heat_latest_score": null,
+      "board_heat_trend_score": null,
+      "board_heat_persistence_score": null,
+      "board_heat_cooling_score": null,
+      "board_heat_observations": null,
+      "board_heat_state": "",
+      "board_heat_summary": "",
+      "change_60d": null,
+      "signal_score": null,
+      "ma_bullish": null,
+      "price_above_ma20": null,
+      "macd_status": "",
+      "rsi_status": "",
+      "breakout_20d_pct": null,
+      "range_20d_pct": null,
+      "volume_ratio_20d": null,
+      "body_pct": null,
+      "pullback_to_ma20_pct": null,
+      "consolidation_days_20d": null,
+      "volatility_20d_pct": null,
+      "max_drawdown_20d_pct": null,
+      "atr_20_pct": null,
+      "daily_quality_score": null,
+      "daily_quality_flags": "",
+      "daily_source": "",
+      "factor_scores": {
+        "value": 87.8009,
+        "liquidity": 68.6207,
+        "momentum": 67.5175,
+        "reversal": 5.0,
+        "activity": 79.1958,
+        "stability": 67.83,
+        "size": 58.6207,
+        "theme_heat": 50.0,
+        "topic_alignment": 50.0
+      },
+      "llm_confidence": 0.58,
+      "llm_sector": "化学制药",
+      "llm_theme": "青蒿素概念+低估值",
+      "llm_tags": [
+        "价值",
+        "事件",
+        "sector:化学制药",
+        "theme:青蒿素概念+低估值",
+        "style_fit:价值+事件，需控制仓位"
+      ],
+      "llm_catalysts": [
+        "青蒿素订单",
+        "集采预期"
+      ],
+      "llm_risks": [
+        "概念炒作"
+      ],
+      "llm_thesis": "价值87.8、PE12.0，主力净流入1亿，情报无立案等红旗。",
+      "llm_style_fit": "价值+事件，需控制仓位",
+      "llm_watch_items": [
+        "概念持续性",
+        "主力净流入"
+      ],
+      "llm_invalidators": [
+        "概念热度一日游"
+      ],
+      "risk_score": 10.0,
+      "risk_level": "low",
+      "risk_penalty": 1.2,
+      "risk_flags": [
+        "概念炒作"
+      ],
+      "excluded_by_risk": false,
+      "portfolio_penalty": 0.0,
+      "portfolio_flags": [],
+      "post_analysis_status": {
+        "scorecard": "completed"
+      },
+      "post_analysis_summaries": {
+        "scorecard": "本地后置评分: value_quality；风险: 概念炒作"
+      },
+      "post_analysis_score_deltas": {
+        "scorecard": 2.4
+      },
+      "post_analysis_results": {
+        "scorecard": {
+          "risk_flags": [
+            "概念炒作"
+          ],
+          "tags": [
+            "value_quality"
+          ]
+        }
+      },
+      "post_analysis_tags": [
+        "value_quality"
+      ],
+      "dsa_context": {},
+      "dsa_news": [],
+      "dsa_analysis_summary": "",
+      "deep_analysis_status": "not_requested",
+      "deep_analysis_query_id": "",
+      "deep_analysis_summary": "",
+      "deep_analysis_error": "",
+      "deep_analysis_result": null,
+      "deep_analysis_signal_score": null,
+      "deep_analysis_sentiment_score": null,
+      "deep_analysis_operation_advice": "",
+      "deep_analysis_trend_prediction": "",
+      "deep_analysis_risk_flags": [],
+      "topic_alignment_status": "unassessed",
+      "topic_alignment_role": "none",
+      "topic_alignment_reason": "缺少题材或热点路线标签，无法评估对齐",
+      "matched_topics": [],
+      "unmatched_topics": []
+    },
+    {
+      "rank": 5,
+      "code": "000878",
+      "name": "云南铜业",
+      "final_score": 69.731,
+      "screen_score": 70.21827586206896,
+      "llm_score": 67.0,
+      "ranking_reason": "动量与价值兼顾，但今日涨5.29%已部分兑现。",
+      "risk_summary": "反转5分、涨幅偏高，铜价回调即回撤。",
+      "price": 12.55,
+      "change_pct": 5.29,
+      "amount": 487322802.18,
+      "total_mv": 30436059702.0,
+      "turnover_rate": 1.98,
+      "volume_ratio": 1.47,
+      "pe_ratio": 14.201788,
+      "pb_ratio": 1.58582017,
+      "industry": "基本金属",
+      "concepts": "",
+      "industry_rank": null,
+      "industry_change_pct": null,
+      "industry_heat_score": null,
+      "concept_heat_score": null,
+      "board_heat_score": null,
+      "board_heat_latest_score": null,
+      "board_heat_trend_score": null,
+      "board_heat_persistence_score": null,
+      "board_heat_cooling_score": null,
+      "board_heat_observations": null,
+      "board_heat_state": "",
+      "board_heat_summary": "",
+      "change_60d": null,
+      "signal_score": null,
+      "ma_bullish": null,
+      "price_above_ma20": null,
+      "macd_status": "",
+      "rsi_status": "",
+      "breakout_20d_pct": null,
+      "range_20d_pct": null,
+      "volume_ratio_20d": null,
+      "body_pct": null,
+      "pullback_to_ma20_pct": null,
+      "consolidation_days_20d": null,
+      "volatility_20d_pct": null,
+      "max_drawdown_20d_pct": null,
+      "atr_20_pct": null,
+      "daily_quality_score": null,
+      "daily_quality_flags": "",
+      "daily_source": "",
+      "factor_scores": {
+        "value": 82.181,
+        "liquidity": 80.6897,
+        "momentum": 73.6925,
+        "reversal": 5.0,
+        "activity": 77.9481,
+        "stability": 62.13,
+        "size": 87.2414,
+        "theme_heat": 50.0,
+        "topic_alignment": 50.0
+      },
+      "llm_confidence": 0.57,
+      "llm_sector": "基本金属",
+      "llm_theme": "铜价+动量领先",
+      "llm_tags": [
+        "周期",
+        "动量",
+        "sector:基本金属",
+        "theme:铜价+动量领先",
+        "style_fit:周期动量型，与价值仓互补"
+      ],
+      "llm_catalysts": [
+        "铜价上行",
+        "库存去化"
+      ],
+      "llm_risks": [
+        "短期涨幅偏高"
+      ],
+      "llm_thesis": "动量73.7池内领先、PE14.2，铜价逻辑清晰。",
+      "llm_style_fit": "周期动量型，与价值仓互补",
+      "llm_watch_items": [
+        "LME铜价",
+        "库存数据"
+      ],
+      "llm_invalidators": [
+        "铜价转跌"
+      ],
+      "risk_score": 10.0,
+      "risk_level": "low",
+      "risk_penalty": 1.2,
+      "risk_flags": [
+        "短期涨幅偏高"
+      ],
+      "excluded_by_risk": false,
+      "portfolio_penalty": 0.0,
+      "portfolio_flags": [],
+      "post_analysis_status": {
+        "scorecard": "completed"
+      },
+      "post_analysis_summaries": {
+        "scorecard": "本地后置评分: capital_confirmed；风险: 短期涨幅偏高"
+      },
+      "post_analysis_score_deltas": {
+        "scorecard": 2.0
+      },
+      "post_analysis_results": {
+        "scorecard": {
+          "risk_flags": [
+            "短期涨幅偏高"
+          ],
+          "tags": [
+            "capital_confirmed"
+          ]
+        }
+      },
+      "post_analysis_tags": [
+        "capital_confirmed"
+      ],
+      "dsa_context": {},
+      "dsa_news": [],
+      "dsa_analysis_summary": "",
+      "deep_analysis_status": "not_requested",
+      "deep_analysis_query_id": "",
+      "deep_analysis_summary": "",
+      "deep_analysis_error": "",
+      "deep_analysis_result": null,
+      "deep_analysis_signal_score": null,
+      "deep_analysis_sentiment_score": null,
+      "deep_analysis_operation_advice": "",
+      "deep_analysis_trend_prediction": "",
+      "deep_analysis_risk_flags": [],
+      "topic_alignment_status": "unassessed",
+      "topic_alignment_role": "none",
+      "topic_alignment_reason": "缺少题材或热点路线标签，无法评估对齐",
+      "matched_topics": [],
+      "unmatched_topics": []
+    }
+  ],
+  "run_id": "3ff4b1c02b5b-ai",
+  "track": "ai",
+  "llm_ranked": true,
+  "llm_market_view": "全市场普涨、候选池中位涨3.64%但主题热度均50，属普涨而非结构行情，需防高位追涨。",
+  "llm_selection_logic": "优先情报干净度与红旗排雷，其次价值+流动性+动量均衡度，再看风格分散避免同逻辑集中。",
+  "llm_portfolio_risk": "名单偏价值周期与制造，若普涨退潮则反转因子低分标的回撤放大；科达制造减持事件为共同情绪扰动。",
+  "llm_coverage": 1.0,
+  "llm_parse_errors": [],
+  "degradation": [
+    "Candidate context collected rows=12",
+    "LLM context truncated: trimmed=candidate_collected_context"
+  ],
+  "snapshot_source": "em_datacenter",
+  "source_errors": [],
+  "deep_analysis_requested": false,
+  "post_analyzers": [
+    "scorecard"
+  ],
+  "daily_enriched": false,
+  "daily_enrich_count": 0,
+  "risk_enabled": true,
+  "portfolio_diversity_enabled": true,
+  "portfolio_concentration_notes": [
+    "Portfolio concentration bucket=医药: penalized=1, codes=600479:中药生产(-4.5)",
+    "Portfolio concentration bucket=周期资源: penalized=2, codes=300483:石油天然气(-4.5),603619:石油天然气(-9.0)",
+    "Portfolio concentration bucket=新能源: penalized=2, codes=002812:新能源(-4.5),002249:电机(-9.0)",
+    "Portfolio hard cap bucket=医药: max=1, deferred=600479",
+    "Portfolio hard cap bucket=周期资源: max=1, deferred=300483,603619",
+    "Portfolio hard cap bucket=新能源: max=1, deferred=002812,002249"
+  ],
+  "saved_path": "track/data/runs/3ff4b1c02b5b-ai.json",
+  "created_at": "2026-11-29T02:04:29.152217+00:00",
+  "portfolio_topic_exposure": {
+    "公用事业": {
+      "count": 1,
+      "share_pct": 20.0,
+      "codes": [
+        "605090"
+      ],
+      "overconcentrated": false
+    },
+    "化肥农药": {
+      "count": 1,
+      "share_pct": 20.0,
+      "codes": [
+        "000893"
+      ],
+      "overconcentrated": false
+    },
+    "医药": {
+      "count": 1,
+      "share_pct": 20.0,
+      "codes": [
+        "600267"
+      ],
+      "overconcentrated": false
+    },
+    "周期资源": {
+      "count": 1,
+      "share_pct": 20.0,
+      "codes": [
+        "000878"
+      ],
+      "overconcentrated": false
+    },
+    "橡胶制品": {
+      "count": 1,
+      "share_pct": 20.0,
+      "codes": [
+        "601058"
+      ],
+      "overconcentrated": false
+    }
+  },
+  "overconcentrated_topics": [],
+  "replacement_candidates": [
+    {
+      "code": "688169",
+      "name": "石头科技",
+      "bucket": "机器人",
+      "sector": "机器人",
+      "final_score": 66.0444
+    },
+    {
+      "code": "300770",
+      "name": "新媒股份",
+      "bucket": "广播电视",
+      "sector": "广播电视",
+      "final_score": 65.5505
+    },
+    {
+      "code": "002130",
+      "name": "沃尔核材",
+      "bucket": "电子器件",
+      "sector": "电子器件",
+      "final_score": 64.7357
+    },
+    {
+      "code": "600060",
+      "name": "海信视像",
+      "bucket": "视听器材",
+      "sector": "视听器材",
+      "final_score": 62.2071
+    },
+    {
+      "code": "600499",
+      "name": "科达制造",
+      "bucket": "新能源",
+      "sector": "专用设备",
+      "final_score": 58.1022
+    }
+  ],
+  "daily_source_counts": {},
+  "daily_quality_flag_counts": {}
+}
