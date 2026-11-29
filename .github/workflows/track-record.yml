@@ -24,7 +24,7 @@ on:
       markets:
         description: "Optional comma-separated subset, e.g. cn,hk"
         required: false
-        default: ""
+        default: "cn"
 
 permissions:
   contents: read
