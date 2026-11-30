@@ -12,7 +12,7 @@ name: Track record
 
 on:
   schedule:
-    - cron: "30 10 * * 1-5" # asia: 18:30 Beijing, after CN/HK/JP/KR/TW (and IN at 18:00) close
+    - cron: "37 10 * * 1-5" # asia: 18:37 Beijing, after CN/HK/JP/KR/TW (and IN at 18:00) close
     #- cron: "30 22 * * 1-5" # us: 06:30 Beijing the next morning
   workflow_dispatch:
     inputs:
@@ -40,7 +40,7 @@ jobs:
   pack:
     if: >-
       (
-        (github.event_name == 'schedule' && github.event.schedule == '30 10 * * 1-5') ||
+        (github.event_name == 'schedule' && github.event.schedule == '37 10 * * 1-5') ||
         (github.event_name == 'workflow_dispatch' && (inputs.session || 'asia') == 'asia')
       ) &&
       github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
